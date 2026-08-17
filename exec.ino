@@ -5,7 +5,7 @@
 #include <WiFiClient.h>
 
 // ===== CONFIG WiFi =====
-const char* ssid = "IFCE_Open";
+const char* ssid = "name_ssid_wifi";
 const char* password = "";
 
 // ===== CONFIG DHT =====
